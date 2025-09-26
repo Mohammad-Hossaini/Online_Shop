@@ -1,6 +1,6 @@
 import ReactDOM from "react-dom/client";
 function App() {
-    return <h1>Hello React!</h1>;
+    return <h1>Welcome To Online Shop Project!</h1>;
 }
 
 const container = document.getElementById("app");
